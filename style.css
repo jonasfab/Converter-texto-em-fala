@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+:root {
+  --background1: #0e0c6e;
+  --background2: #7047bd;
+  --color: #f7f5fb;
+  --details: #ea00ff;
+  --textarea: #403d84;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+body {
+  background: linear-gradient(45deg, var(--background1), var(--background2));
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--color);
+}
+h1 {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+span {
+  color: var(--details);
+  border-bottom: 2px solid var(--color);
+}
+textarea {
+  width: 70.5rem;
+  height: 15.6rem;
+  background-color: var(--textarea);
+  color: var(--color);
+  outline: none;
+  border-radius: 0.6rem;
+  border: 1px solid var(--color);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  padding: 1rem;
+  resize: none;
+}
+textarea::placeholder {
+  font-size: 1rem;
+  color: var(--color);
+}
+.row {
+  display: flex;
+  gap: 1.2rem;
+  width: 37.5rem;
+  align-items: center;
+}
+button {
+  color: var(--color);
+  background-color: var(--details);
+  padding: 0.6rem 1.8rem;
+  border-radius: 2.1rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+select {
+  flex: 1;
+  color: var(--color);
+  background-color: var(--textarea);
+  height: 3.125rem;
+  padding: 0 1.2rem;
+  outline: none;
+  border: none;
+  border-radius: 2.1rem;
+  appearance: none;
+  background-image: url("divisa-para-baixo.png");
+  background-repeat: no-repeat;
+  background-size: 1rem;
+  background-position-x: calc(100% - 3%);
+  background-position-y: 20px;
+}
+@media screen and (max-width: 650px) {
+  textarea,
+  .row {
+    width: 28rem;
+  }
+}
+@media screen and (max-width: 450px) {
+  textarea,
+  .row {
+    width: 20rem;
+  }
+  .row {
+    gap: 0.3rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  button p {
+    display: none;
+  }
+}
+@media screen and (max-width: 350px) {
+  textarea,
+  .row {
+    width: 16rem;
+  }
+  .row {
+    gap: 0.3rem;
+    flex-direction: column;
+    height: fit-content;
+  }
+  select {
+    margin-bottom: 0.6rem;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  button p {
+    display: none;
+  }
+}
+button {
+  transition: transform 0.2s ease, background-color 0.3s;
+}
+button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+  .footer-content {
+      display: flex;
+      position: fixed;
+ 
+      justify-content: center;
+      bottom: 0;
+      text-align: end;
+      width: 100%;
+      padding: 5px;
+      color: #888;
+      background: #7047bd;
+
+    }
+
+    .footer-content02 {
+      background: #403d84 ;
+      padding: 4px 10px;
+      text-align: left;
+      border-radius: 3px !important;
+    }
+
+
+    footer a {
+      color: #da1feb;
+      text-decoration: none;
+
+    }
